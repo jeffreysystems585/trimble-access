@@ -123,3 +123,4 @@ Existing measured points keep their stored grid coordinates. New points after th
 Trimble Access is a product of Trimble Inc. Windows is a trademark of Microsoft Corporation. All other product names and trademarks are the property of their respective owners.
 
 <!-- m:ce67c8c805 -->
+
